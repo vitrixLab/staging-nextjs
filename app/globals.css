@@ -187,6 +187,56 @@ body{overflow-x:hidden}
 h1,h2,h3,h4,h5,h6{font-weight:500}
 button{font-family:inherit}
 
+/* 404 page */
+.notfound{
+  min-height:100svh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:48px 24px;
+  text-align:center;
+  color:#fff;
+  background:
+    radial-gradient(circle at 15% 10%,rgba(46,123,242,.28),transparent 32%),
+    radial-gradient(circle at 85% 15%,rgba(123,98,232,.24),transparent 30%),
+    linear-gradient(135deg,#081724,#102b40);
+}
+.notfound-inner{max-width:680px;margin:0 auto}
+.notfound .notfound-code{
+  margin:14px 0 0;
+  max-width:none;
+  font-size:clamp(104px,22vw,200px);
+  font-style:normal;
+  line-height:.85;
+  font-weight:900;
+  letter-spacing:-.08em;
+  background:linear-gradient(90deg,#62a1ff,#62ddb2,#a18cff);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+.notfound h1{
+  margin:18px 0 10px;
+  font-size:clamp(30px,5vw,48px);
+  line-height:1.05;
+  letter-spacing:-.03em;
+  color:#fff;
+}
+.notfound p{
+  margin:0 auto;
+  max-width:520px;
+  color:#b9cad6;
+  font-size:17px;
+  line-height:1.6;
+}
+.notfound-rule{
+  width:56px;
+  height:3px;
+  margin:28px auto 0;
+  border-radius:2px;
+  background:linear-gradient(90deg,var(--blue),var(--green));
+}
+
 /* Next.js additions */
 img{max-width:100%}
 :focus-visible{outline:3px solid rgba(46,123,242,.55);outline-offset:2px}
